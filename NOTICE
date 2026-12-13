@@ -1,0 +1,38 @@
+AI Editor
+Copyright 2026 tungbeo12111
+
+This product is a derivative work of CapCap
+(https://github.com/notepower2k1/CapCap), Copyright notepower2k1,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+"CapCap" and its logo are the names and marks of the original project;
+AI Editor is not affiliated with or endorsed by the CapCap author.
+Third-party components and their licenses are listed in
+THIRD_PARTY_LICENSES.md, kept unchanged from CapCap.
+
+Changes made in AI Editor (2026), relative to CapCap 9.3.0 (commit 0c671ca):
+
+- Renamed the application to "AI Editor" with a new logo and icons; the
+  CapCap name remains only where it credits the original project or names
+  internal identifiers (environment variables, file formats).
+- Removed the original author's donation QR codes and support links;
+  feedback and issue links point to the AI Editor repository.
+- Usage statistics and the Supporter key / update service of CapCap are
+  turned off; no data is sent to the CapCap servers.
+- Removed bundled FFmpeg executables (over 50 MB) from the repository;
+  Manage Resources and scripts/setup_resources.py download and verify them.
+- Manage Resources: new "Core Components" (FFmpeg, Silero VAD, UVR
+  MDX-NET, libmpv, Nemotron CPU runtime) pinned by SHA-256; partial Piper
+  packs are reported; missing components are reported before a run.
+- Accept the re-uploaded ERes2Net speaker matching model.
+- Gemini Web translation: detect answers in the 2026 Gemini interface.
+- Series memory remembers each character's TTS voice across episodes.
+- Pinned PyAV below 19 for faster-whisper; documented Python 3.12+.
+
+Each modified source file carries a "Modified by" line at the top. Files
+without comment syntax (JSON) that were changed: see the list below.
+  browser_extension/manifest.json (name and description)
+  bin/cuda12_fw/README.txt (application name)
+  assets/capcap.png, assets/capcap_white.png, assets/capcap.ico,
+  browser_extension/icons/*.png (replaced with the AI Editor logo)
+Removed: assets/qr.png, assets/buymeacoffee.png, assets/demo_gif.gif,
+  bin/ffmpeg/ffmpeg.exe, bin/ffmpeg/ffprobe.exe

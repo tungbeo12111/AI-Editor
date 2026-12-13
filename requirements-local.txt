@@ -1,0 +1,23 @@
+# Modified by tungbeo12111 in 2026 for AI Editor (based on CapCap by notepower2k1, Apache-2.0).
+-r requirements-base.txt
+
+edge-tts
+soundfile
+# PyAV 19 removed av.open(metadata_errors=...), which faster-whisper 1.2.x
+# still passes when decoding audio.
+av<19
+numpy
+huggingface_hub
+faster-whisper
+# CUDA 12.8 / Blackwell-compatible CTranslate2 runtime. faster-whisper
+# allows older 4.x releases, which may not support the bundled CUDA pack.
+ctranslate2>=4.6.3,<5
+vietnormalizer
+piper-tts
+onnxruntime-gpu==1.20.2
+scipy
+openai
+librosa
+rapidocr
+opencv-python-headless
+sherpa-onnx
